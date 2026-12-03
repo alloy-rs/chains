@@ -159,6 +159,9 @@ impl<'de> serde::Deserialize<'de> for Chain {
             }
 
             fn visit_str<E: serde::de::Error>(self, value: &str) -> Result<Self::Value, E> {
+                if let Some(named) = NamedChain::from_serde_str(value) {
+                    return Ok(Chain::from_named(named));
+                }
                 value.parse().map_err(serde::de::Error::custom)
             }
         }
@@ -998,5 +1001,21 @@ mod tests {
         ];
         assert_eq!(serde_json::from_str::<alloc::vec::Vec<Chain>>(chains).unwrap(), expected);
         assert_eq!(serde_json::to_string(&expected).unwrap(), re);
+    }
+}
+
+#[cfg(all(test, feature = "serde"))]
+mod serde_alias_tests {
+    use super::*;
+    use crate::generated::named::SERDE_ALIASES;
+
+    #[test]
+    fn chain_accepts_serde_aliases() {
+        for &(named, alias) in SERDE_ALIASES {
+            let json = format!("\"{alias}\"");
+            let chain =
+                serde_json::from_str::<Chain>(&json).unwrap_or_else(|e| panic!("{alias}: {e}"));
+            assert_eq!(chain, Chain::from_named(named), "{alias}");
+        }
     }
 }
