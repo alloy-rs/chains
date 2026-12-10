@@ -1153,7 +1153,7 @@
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "4646": {
-      "internalId": "MSTChain",
+      "internalId": "Mst",
       "name": "mst",
       "averageBlocktimeHint": 3000,
       "isLegacy": false,
@@ -1765,15 +1765,15 @@
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "54635": {
-      "internalId": "MSTChainTestnet",
-      "name": "mst-testnet",
+      "internalId": "MstCoralTestnet",
+      "name": "mst-coral-testnet",
       "averageBlocktimeHint": 3000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "tMSTC",
-      "etherscanApiUrl": "https://testnet.mstscan.com/api",
-      "etherscanBaseUrl": "https://testnet.mstscan.com",
+      "etherscanApiUrl": "https://coral.mstscan.com/api",
+      "etherscanBaseUrl": "https://coral.mstscan.com",
       "etherscanApiKeyName": null
     },
     "55244": {
