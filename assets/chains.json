@@ -104,8 +104,8 @@
       "supportsShanghai": false,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": null,
-      "etherscanBaseUrl": null,
+      "etherscanApiUrl": "https://blockscout.cronos.com/api",
+      "etherscanBaseUrl": "https://blockscout.cronos.com",
       "etherscanApiKeyName": null
     },
     "30": {
@@ -2156,8 +2156,8 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": null,
-      "etherscanBaseUrl": null,
+      "etherscanApiUrl": "https://scrollscan.com/api",
+      "etherscanBaseUrl": "https://scrollscan.com",
       "etherscanApiKeyName": null
     },
     "560048": {

@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Check the registry's Etherscan v2 URLs against Etherscan's supported chain list.
 
-Etherscan's v2 API answers only for the chains in https://api.etherscan.io/v2/chainlist. For any
-other chain ID it returns "Missing or unsupported chainid parameter", so a registry entry pointing
-there is unusable. This script fails if the registry has such an entry and reports chains that
-Etherscan supports but the registry does not route to it.
+This script fails when a chain routed to Etherscan v2 is missing from its current chain list.
+Confirm the API response before changing the registry, since outages can also affect the list.
+It also reports listed chains that the registry does not route to Etherscan.
 """
 
 from __future__ import annotations
@@ -63,7 +62,7 @@ def main() -> int:
     for chain in unsupported:
         print(
             f"error: {chain['internalId']} ({chain['chainId']}) uses the Etherscan v2 API, "
-            "which does not support this chain",
+            "but is missing from its chain list",
             file=sys.stderr,
         )
     for chain_id, name in not_routed:

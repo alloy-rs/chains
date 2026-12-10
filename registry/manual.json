@@ -285,7 +285,9 @@
       "internalId": "Cronos",
       "name": "cronos",
       "averageBlocktimeHint": 5700,
-      "nativeCurrencySymbol": null
+      "nativeCurrencySymbol": null,
+      "etherscanApiUrl": "https://blockscout.cronos.com/api",
+      "etherscanBaseUrl": "https://blockscout.cronos.com"
     },
     {
       "chainId": 338,
@@ -442,8 +444,10 @@
       "name": "scroll",
       "averageBlocktimeHint": 3000,
       "supportsShanghai": true,
+      "etherscanApiUrl": "https://scrollscan.com/api",
       "wrappedNativeToken": "0x5300000000000000000000000000000000000004",
-      "nativeCurrencySymbol": "ETH"
+      "nativeCurrencySymbol": "ETH",
+      "etherscanBaseUrl": "https://scrollscan.com"
     },
     {
       "chainId": 534351,
