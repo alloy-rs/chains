@@ -2529,6 +2529,32 @@
       "nativeCurrencySymbol": "DEX",
       "etherscanApiUrl": "https://explorer-testnet.codexnetwork.org/api",
       "etherscanBaseUrl": "https://explorer-testnet.codexnetwork.org"
+    },
+    {
+      "chainId": 4646,
+      "internalId": "Mst",
+      "name": "mst",
+      "aliases": [
+        "mst-chain",
+        "mst-mainnet"
+      ],
+      "averageBlocktimeHint": 3000,
+      "supportsShanghai": true,
+      "nativeCurrencySymbol": "MSTC",
+      "wrappedNativeToken": "0x30e4ba6867a9232E8f65fDE161297F9486424Ba5",
+      "etherscanBaseUrl": "https://mstscan.com",
+      "etherscanApiUrl": "https://mstscan.com/api"
+    },
+    {
+      "chainId": 54635,
+      "internalId": "MstCoralTestnet",
+      "name": "mst-coral-testnet",
+      "averageBlocktimeHint": 3000,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "tMSTC",
+      "etherscanBaseUrl": "https://coral.mstscan.com",
+      "etherscanApiUrl": "https://coral.mstscan.com/api"
     }
   ]
 }

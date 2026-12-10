@@ -1152,6 +1152,18 @@
       "etherscanBaseUrl": "https://memecorescan.io",
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
+    "4646": {
+      "internalId": "Mst",
+      "name": "mst",
+      "averageBlocktimeHint": 3000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "MSTC",
+      "etherscanApiUrl": "https://mstscan.com/api",
+      "etherscanBaseUrl": "https://mstscan.com",
+      "etherscanApiKeyName": null
+    },
     "4663": {
       "internalId": "Robinhood",
       "name": "robinhood",
@@ -1750,6 +1762,18 @@
       "nativeCurrencySymbol": "SOPH",
       "etherscanApiUrl": null,
       "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
+    "54635": {
+      "internalId": "MstCoralTestnet",
+      "name": "mst-coral-testnet",
+      "averageBlocktimeHint": 3000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "tMSTC",
+      "etherscanApiUrl": "https://coral.mstscan.com/api",
+      "etherscanBaseUrl": "https://coral.mstscan.com",
       "etherscanApiKeyName": null
     },
     "55244": {
