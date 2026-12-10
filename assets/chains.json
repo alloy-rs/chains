@@ -1376,9 +1376,9 @@
       "supportsShanghai": false,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=11124",
-      "etherscanBaseUrl": "https://sepolia.abscan.org",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "13370": {
       "internalId": "Cannon",
@@ -1688,9 +1688,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=43113",
-      "etherscanBaseUrl": "https://testnet.snowscan.xyz",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://api.routescan.io/v2/network/testnet/evm/43113/etherscan/api",
+      "etherscanBaseUrl": "https://testnet.snowtrace.io",
+      "etherscanApiKeyName": null
     },
     "43114": {
       "internalId": "Avalanche",

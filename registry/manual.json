@@ -777,9 +777,8 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=43113",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY",
-      "etherscanBaseUrl": "https://testnet.snowscan.xyz"
+      "etherscanApiUrl": "https://api.routescan.io/v2/network/testnet/evm/43113/etherscan/api",
+      "etherscanBaseUrl": "https://testnet.snowtrace.io"
     },
     {
       "chainId": 42220,
@@ -2028,12 +2027,9 @@
       "averageBlocktimeHint": 1000,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=11124",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY",
       "tags": [
         "elastic"
-      ],
-      "etherscanBaseUrl": "https://sepolia.abscan.org"
+      ]
     },
     {
       "chainId": 21000000,
