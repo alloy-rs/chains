@@ -162,7 +162,7 @@ impl<'de> serde::Deserialize<'de> for Chain {
                 if let Some(named) = NamedChain::from_serde_str(value) {
                     return Ok(Chain::from_named(named));
                 }
-                value.parse().map_err(serde::de::Error::custom)
+                value.parse::<u64>().map(Chain::from_id).map_err(E::custom)
             }
         }
 
@@ -991,27 +991,23 @@ mod tests {
     #[cfg(feature = "serde")]
     #[test]
     fn test_serde() {
-        let chains = r#"["mainnet",1,137,80002]"#;
-        let re = r#"["mainnet","mainnet","polygon","amoy"]"#;
+        let chains = r#"["mainnet",1,"137",80002,"9876543210"]"#;
+        let re = r#"["mainnet","mainnet","polygon","amoy",9876543210]"#;
         let expected = [
             Chain::from_named(NamedChain::Mainnet),
             Chain::mainnet(),
             Chain::from_named(NamedChain::Polygon),
             Chain::from_id(80002),
+            Chain::from_id(9876543210),
         ];
         assert_eq!(serde_json::from_str::<alloc::vec::Vec<Chain>>(chains).unwrap(), expected);
         assert_eq!(serde_json::to_string(&expected).unwrap(), re);
     }
-}
 
-#[cfg(all(test, feature = "serde"))]
-mod serde_alias_tests {
-    use super::*;
-    use crate::generated::named::SERDE_ALIASES;
-
+    #[cfg(feature = "serde")]
     #[test]
     fn chain_accepts_serde_aliases() {
-        for &(named, alias) in SERDE_ALIASES {
+        for &(named, alias) in crate::generated::named::SERDE_ALIASES {
             let json = format!("\"{alias}\"");
             let chain =
                 serde_json::from_str::<Chain>(&json).unwrap_or_else(|e| panic!("{alias}: {e}"));
