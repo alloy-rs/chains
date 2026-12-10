@@ -1108,6 +1108,8 @@
       "name": "xai",
       "averageBlocktimeHint": 260,
       "supportsShanghai": true,
+      "etherscanApiUrl": "https://explorer.xai-chain.net/api",
+      "etherscanBaseUrl": "https://explorer.xai-chain.net",
       "nativeCurrencySymbol": "XAI"
     },
     {
@@ -1117,7 +1119,9 @@
       "averageBlocktimeHint": 260,
       "supportsShanghai": true,
       "isTestnet": true,
-      "nativeCurrencySymbol": "XAI"
+      "nativeCurrencySymbol": "XAI",
+      "etherscanApiUrl": "https://testnet-explorer-v2.xai-chain.net/api",
+      "etherscanBaseUrl": "https://testnet-explorer-v2.xai-chain.net"
     },
     {
       "chainId": 216,

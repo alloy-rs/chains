@@ -1443,7 +1443,7 @@ static NATIVE_CURRENCY_SYMBOLS: [&str; 68] = [
     "DEX", "BTCN", "PAS", "KSM", "DOT", "DEGEN",
 ];
 
-static ETHERSCAN_API_URLS: [&str; 150] = [
+static ETHERSCAN_API_URLS: [&str; 152] = [
     "https://api.etherscan.io/v2/api?chainid=1",
     "https://api.etherscan.io/v2/api?chainid=10",
     "https://flare-explorer.flare.network/api",
@@ -1572,6 +1572,7 @@ static ETHERSCAN_API_URLS: [&str; 150] = [
     "https://sepolia-explorer.syndr.com/api",
     "https://scrollscan.com/api",
     "https://api.etherscan.io/v2/api?chainid=560048",
+    "https://explorer.xai-chain.net/api",
     "https://network.radiustech.xyz/api",
     "https://api.etherscan.io/v2/api?chainid=747474",
     "https://explorer-sepolia.inkonchain.com/api/v2",
@@ -1594,9 +1595,10 @@ static ETHERSCAN_API_URLS: [&str; 150] = [
     "https://skale-base-explorer.skalenodes.com/api",
     "https://api.aurorascan.dev/api",
     "https://testnet.aurorascan.dev/api",
+    "https://testnet-explorer-v2.xai-chain.net/api",
 ];
 
-static ETHERSCAN_BASE_URLS: [&str; 153] = [
+static ETHERSCAN_BASE_URLS: [&str; 155] = [
     "https://etherscan.io",
     "https://optimistic.etherscan.io",
     "https://flare-explorer.flare.network",
@@ -1728,6 +1730,7 @@ static ETHERSCAN_BASE_URLS: [&str; 153] = [
     "https://sepolia-explorer.syndr.com",
     "https://scrollscan.com",
     "https://hoodi.etherscan.io",
+    "https://explorer.xai-chain.net",
     "https://network.radiustech.xyz",
     "https://katanascan.com",
     "https://explorer-sepolia.inkonchain.com",
@@ -1750,6 +1753,7 @@ static ETHERSCAN_BASE_URLS: [&str; 153] = [
     "https://skale-base-explorer.skalenodes.com",
     "https://aurorascan.dev",
     "https://testnet.aurorascan.dev",
+    "https://testnet-explorer-v2.xai-chain.net",
 ];
 
 static ETHERSCAN_API_KEY_NAMES: [&str; 13] = [
@@ -2024,34 +2028,34 @@ static CHAIN_DATA: [ChainData; 209] = {
         d(178, 0, N, N, N, 3000, S | T, W),
         d(179, 0, 126, 129, N, 3000, S, 35),
         d(180, N, 127, 130, 0, 0, S | T, W),
-        d(181, 60, N, N, N, 260, S, W),
+        d(181, 60, 128, 131, N, 260, S, W),
         d(182, 61, N, N, N, 1000, S | T, W),
-        d(183, 56, 128, 131, N, 500, S, W),
-        d(184, 0, 129, 132, 0, 1000, S | O, W),
-        d(185, N, 130, 133, 1, 1000, S | T | O, W),
-        d(186, N, 131, 134, N, 2000, S | T, W),
-        d(187, N, 132, 135, N, 1000, S | T | O, W),
+        d(183, 56, 129, 132, N, 500, S, W),
+        d(184, 0, 130, 133, 0, 1000, S | O, W),
+        d(185, N, 131, 134, 1, 1000, S | T | O, W),
+        d(186, N, 132, 135, N, 2000, S | T, W),
+        d(187, N, 133, 136, N, 1000, S | T | O, W),
         d(188, 55, N, N, N, 0, L | T, W),
-        d(189, 62, 133, 136, N, 520, S | T, W),
-        d(190, 42, 134, 137, 1, 500, S | T, W),
-        d(191, N, 135, 138, 1, 2000, O, W),
-        d(192, 51, 136, 139, 1, 1000, S | T, W),
-        d(193, 0, 137, 140, 0, 0, S | T | E, W),
-        d(194, 0, 138, 141, 0, 2000, S | T | O, W),
-        d(195, 63, 139, 142, 2, 0, S, W),
-        d(196, 63, 140, 143, 2, 0, S | T, W),
+        d(189, 62, 134, 137, N, 520, S | T, W),
+        d(190, 42, 135, 138, 1, 500, S | T, W),
+        d(191, N, 136, 139, 1, 2000, O, W),
+        d(192, 51, 137, 140, 1, 1000, S | T, W),
+        d(193, 0, 138, 141, 0, 0, S | T | E, W),
+        d(194, 0, 139, 142, 0, 2000, S | T | O, W),
+        d(195, 63, 140, 143, 2, 0, S, W),
+        d(196, 63, 141, 144, 2, 0, S | T, W),
         d(197, N, N, N, N, 2000, S | T | O, W),
-        d(198, N, 141, 144, 1, 1000, T, W),
-        d(199, 64, 142, 145, 1, 2000, S | T, W),
-        d(200, 65, 143, 146, 1, 2000, S, W),
-        d(201, 66, 144, 147, 1, 2000, S, W),
+        d(198, N, 142, 145, 1, 1000, T, W),
+        d(199, 64, 143, 146, 1, 2000, S | T, W),
+        d(200, 65, 144, 147, 1, 2000, S, W),
+        d(201, 66, 145, 148, 1, 2000, S, W),
         d(202, 54, N, N, N, 1000, L | T | X, W),
-        d(203, 67, 145, 148, N, 600, 0, W),
-        d(204, N, 146, 149, 1, 2000, S | T | O, W),
-        d(205, N, 147, 150, 1, 1000, 0, W),
-        d(206, N, 148, 151, 0, 1100, 0, W),
-        d(207, N, 149, 152, 0, 1100, T, W),
-        d(208, 60, N, N, N, 260, S | T, W),
+        d(203, 67, 146, 149, N, 600, 0, W),
+        d(204, N, 147, 150, 1, 2000, S | T | O, W),
+        d(205, N, 148, 151, 1, 1000, 0, W),
+        d(206, N, 149, 152, 0, 1100, 0, W),
+        d(207, N, 150, 153, 0, 1100, T, W),
+        d(208, 60, 151, 154, N, 260, S | T, W),
     ]
 };
 

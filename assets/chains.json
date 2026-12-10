@@ -2180,8 +2180,8 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "XAI",
-      "etherscanApiUrl": null,
-      "etherscanBaseUrl": null,
+      "etherscanApiUrl": "https://explorer.xai-chain.net/api",
+      "etherscanBaseUrl": "https://explorer.xai-chain.net",
       "etherscanApiKeyName": null
     },
     "688688": {
@@ -2504,8 +2504,8 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "XAI",
-      "etherscanApiUrl": null,
-      "etherscanBaseUrl": null,
+      "etherscanApiUrl": "https://testnet-explorer-v2.xai-chain.net/api",
+      "etherscanBaseUrl": "https://testnet-explorer-v2.xai-chain.net",
       "etherscanApiKeyName": null
     }
   }
