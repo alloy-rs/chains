@@ -435,7 +435,7 @@
     "204": {
       "internalId": "OpBNBMainnet",
       "name": "opbnb-mainnet",
-      "averageBlocktimeHint": 1000,
+      "averageBlocktimeHint": 250,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -1239,7 +1239,7 @@
     "5611": {
       "internalId": "OpBNBTestnet",
       "name": "opbnb-testnet",
-      "averageBlocktimeHint": 1000,
+      "averageBlocktimeHint": 250,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
