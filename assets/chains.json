@@ -607,7 +607,7 @@
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=480",
       "etherscanBaseUrl": "https://worldscan.org",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
@@ -1195,7 +1195,7 @@
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4801",
       "etherscanBaseUrl": "https://sepolia.worldscan.org",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
