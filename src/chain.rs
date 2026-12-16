@@ -967,6 +967,14 @@ mod tests {
     }
 
     #[test]
+    fn test_moderato_alias_keeps_canonical_name() {
+        let chain = "moderato".parse::<Chain>().unwrap();
+        assert_eq!(chain, Chain::tempo_moderato());
+        assert_eq!(chain.id(), 42431);
+        assert_eq!(chain.to_string(), "tempo-moderato");
+    }
+
+    #[test]
     fn test_chiado_is_testnet() {
         assert!(NamedChain::Chiado.is_testnet());
         assert!(!NamedChain::Gnosis.is_testnet());
