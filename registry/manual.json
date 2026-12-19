@@ -1758,6 +1758,14 @@
       "etherscanBaseUrl": "https://testnet.xdcscan.com"
     },
     {
+      "chainId": 5051,
+      "internalId": "XdcQnet",
+      "name": "xdc-qnet",
+      "averageBlocktimeHint": 2000,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "TXDC"
+    },
+    {
       "chainId": 130,
       "internalId": "Unichain",
       "name": "unichain",
