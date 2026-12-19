@@ -1236,6 +1236,18 @@
       "etherscanBaseUrl": "https://arc.etherscan.io",
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
+    "5051": {
+      "internalId": "XdcQnet",
+      "name": "xdc-qnet",
+      "averageBlocktimeHint": 2000,
+      "isLegacy": false,
+      "supportsShanghai": false,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "TXDC",
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
     "5611": {
       "internalId": "OpBNBTestnet",
       "name": "opbnb-testnet",
