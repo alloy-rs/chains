@@ -1551,7 +1551,7 @@
       ],
       "averageBlocktimeHint": 2000,
       "supportsShanghai": true,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=480",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY",
       "tags": [
@@ -1569,7 +1569,7 @@
       "averageBlocktimeHint": 2000,
       "supportsShanghai": true,
       "isTestnet": true,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4801",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY",
       "tags": [

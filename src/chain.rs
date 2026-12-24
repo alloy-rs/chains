@@ -971,6 +971,13 @@ mod tests {
     }
 
     #[test]
+    fn test_world_native_currency_symbol() {
+        // World Chain is an OP Stack L2 that pays gas in ETH; WLD is an ERC-20 on it.
+        assert_eq!(NamedChain::World.native_currency_symbol(), Some("ETH"));
+        assert_eq!(NamedChain::WorldSepolia.native_currency_symbol(), Some("ETH"));
+    }
+
+    #[test]
     fn test_moderato_alias_keeps_canonical_name() {
         let chain = "moderato".parse::<Chain>().unwrap();
         assert_eq!(chain, Chain::tempo_moderato());
