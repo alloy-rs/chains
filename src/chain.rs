@@ -228,7 +228,10 @@ impl Chain {
         Self(ChainKind::Named(named))
     }
 
-    /// Creates a new [`Chain`] by wrapping a [`NamedChain`].
+    /// Creates a new [`Chain`] from the given chain ID.
+    ///
+    /// If the ID belongs to a known [`NamedChain`], the result is [`ChainKind::Named`],
+    /// otherwise it is [`ChainKind::Id`].
     #[inline]
     pub fn from_id(id: u64) -> Self {
         if let Ok(named) = NamedChain::try_from(id) {
@@ -818,7 +821,8 @@ impl Chain {
         }
     }
 
-    /// Returns whether the chain implements EIP-1559 (with the type 2 EIP-2718 transaction type).
+    /// Returns whether the chain is a legacy chain, i.e. it does not implement EIP-1559
+    /// (the type 2 EIP-2718 transaction type).
     ///
     /// See [`NamedChain::is_legacy`] for more info.
     pub const fn is_legacy(self) -> bool {
@@ -971,6 +975,14 @@ mod tests {
         // World Chain is an OP Stack L2 that pays gas in ETH; WLD is an ERC-20 on it.
         assert_eq!(NamedChain::World.native_currency_symbol(), Some("ETH"));
         assert_eq!(NamedChain::WorldSepolia.native_currency_symbol(), Some("ETH"));
+    }
+
+    #[test]
+    fn test_moderato_alias_keeps_canonical_name() {
+        let chain = "moderato".parse::<Chain>().unwrap();
+        assert_eq!(chain, Chain::tempo_moderato());
+        assert_eq!(chain.id(), 42431);
+        assert_eq!(chain.to_string(), "tempo-moderato");
     }
 
     #[test]
