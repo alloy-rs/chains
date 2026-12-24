@@ -122,7 +122,8 @@ impl NamedChain {
         %%custom_sourcify_predicate
     }
 
-    /// Returns whether the chain implements EIP-1559.
+    /// Returns whether the chain is a legacy chain, i.e. it does not implement EIP-1559
+    /// (the type 2 EIP-2718 transaction type).
     #[inline]
     pub const fn is_legacy(self) -> bool {
         %%legacy_predicate

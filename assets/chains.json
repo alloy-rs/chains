@@ -104,9 +104,9 @@
       "supportsShanghai": false,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=25",
-      "etherscanBaseUrl": "https://cronoscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://blockscout.cronos.com/api",
+      "etherscanBaseUrl": "https://blockscout.cronos.com",
+      "etherscanApiKeyName": null
     },
     "30": {
       "internalId": "Rsk",
@@ -420,17 +420,29 @@
       "etherscanBaseUrl": "https://redbelly.testnet.routescan.io",
       "etherscanApiKeyName": "ROUTESCAN_API_KEY"
     },
-    "204": {
-      "internalId": "OpBNBMainnet",
-      "name": "opbnb-mainnet",
+    "196": {
+      "internalId": "XLayer",
+      "name": "xlayer",
       "averageBlocktimeHint": 1000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
+      "nativeCurrencySymbol": "OKB",
+      "etherscanApiUrl": "https://www.oklink.com/api/v5/explorer/contract/verify-source-code-plugin/XLAYER",
+      "etherscanBaseUrl": "https://www.oklink.com/x-layer/evm",
+      "etherscanApiKeyName": "OKLINK_API_KEY"
+    },
+    "204": {
+      "internalId": "OpBNBMainnet",
+      "name": "opbnb-mainnet",
+      "averageBlocktimeHint": 250,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
       "nativeCurrencySymbol": "BNB",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=204",
-      "etherscanBaseUrl": "https://opbnb.bscscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "216": {
       "internalId": "HappychainTestnet",
@@ -485,7 +497,7 @@
       "name": "boba",
       "averageBlocktimeHint": null,
       "isLegacy": false,
-      "supportsShanghai": false,
+      "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
       "etherscanApiUrl": "https://api.bobascan.com/api",
@@ -595,7 +607,7 @@
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=480",
       "etherscanBaseUrl": "https://worldscan.org",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
@@ -749,7 +761,7 @@
       "name": "hyperliquid-testnet",
       "averageBlocktimeHint": 1000,
       "isLegacy": false,
-      "supportsShanghai": false,
+      "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "HYPE",
       "etherscanApiUrl": null,
@@ -761,7 +773,7 @@
       "name": "hyperliquid",
       "averageBlocktimeHint": 1000,
       "isLegacy": false,
-      "supportsShanghai": false,
+      "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "HYPE",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=999",
@@ -836,9 +848,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "GLMR",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=1284",
-      "etherscanBaseUrl": "https://moonbeam.moonscan.io",
-      "etherscanApiKeyName": "MOONSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "1285": {
       "internalId": "Moonriver",
@@ -848,9 +860,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "MOVR",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=1285",
-      "etherscanBaseUrl": "https://moonriver.moonscan.io",
-      "etherscanApiKeyName": "MOONSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "1287": {
       "internalId": "Moonbase",
@@ -860,9 +872,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "DEV",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=1287",
-      "etherscanBaseUrl": "https://moonbase.moonscan.io",
-      "etherscanApiKeyName": "MOONSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "1301": {
       "internalId": "UnichainSepolia",
@@ -996,6 +1008,30 @@
       "etherscanBaseUrl": "https://soneium.blockscout.com",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
     },
+    "1874": {
+      "internalId": "WhitechainSepolia",
+      "name": "whitechain-sepolia",
+      "averageBlocktimeHint": 1000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "WBT",
+      "etherscanApiUrl": "https://explorer.testnet.whitechain.io/api",
+      "etherscanBaseUrl": "https://explorer.testnet.whitechain.io",
+      "etherscanApiKeyName": null
+    },
+    "1875": {
+      "internalId": "Whitechain",
+      "name": "whitechain",
+      "averageBlocktimeHint": 1000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "WBT",
+      "etherscanApiUrl": "https://explorer.whitechain.io/api",
+      "etherscanBaseUrl": "https://explorer.whitechain.io",
+      "etherscanApiKeyName": null
+    },
     "1946": {
       "internalId": "SoneiumMinatoTestnet",
       "name": "soneium-minato-testnet",
@@ -1040,9 +1076,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=2522",
-      "etherscanBaseUrl": "https://holesky.fraxscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "2741": {
       "internalId": "Abstract",
@@ -1116,17 +1152,29 @@
       "etherscanBaseUrl": "https://memecorescan.io",
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
+    "4646": {
+      "internalId": "Mst",
+      "name": "mst",
+      "averageBlocktimeHint": 3000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "MSTC",
+      "etherscanApiUrl": "https://mstscan.com/api",
+      "etherscanBaseUrl": "https://mstscan.com",
+      "etherscanApiKeyName": null
+    },
     "4663": {
       "internalId": "Robinhood",
       "name": "robinhood",
-      "averageBlocktimeHint": 400,
+      "averageBlocktimeHint": 100,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://robinhoodchain.blockscout.com/api",
-      "etherscanBaseUrl": "https://robinhoodchain.blockscout.com",
-      "etherscanApiKeyName": null
+      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4663",
+      "etherscanBaseUrl": "https://robin.etherscan.io",
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "4689": {
       "internalId": "Iotex",
@@ -1147,7 +1195,7 @@
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
-      "nativeCurrencySymbol": "WRLD",
+      "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4801",
       "etherscanBaseUrl": "https://sepolia.worldscan.org",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
@@ -1176,17 +1224,29 @@
       "etherscanBaseUrl": "https://sepolia.mantlescan.xyz",
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
+    "5042": {
+      "internalId": "Arc",
+      "name": "arc",
+      "averageBlocktimeHint": 500,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "USDC",
+      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=5042",
+      "etherscanBaseUrl": "https://arc.etherscan.io",
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+    },
     "5611": {
       "internalId": "OpBNBTestnet",
       "name": "opbnb-testnet",
-      "averageBlocktimeHint": 1000,
+      "averageBlocktimeHint": 250,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "BNB",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=5611",
-      "etherscanBaseUrl": "https://opbnb-testnet.bscscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "6343": {
       "internalId": "MegaEthTestnet",
@@ -1314,7 +1374,7 @@
       "averageBlocktimeHint": 5000,
       "isLegacy": false,
       "supportsShanghai": true,
-      "isTestnet": false,
+      "isTestnet": true,
       "nativeCurrencySymbol": null,
       "etherscanApiUrl": "https://gnosis-chiado.blockscout.com/api",
       "etherscanBaseUrl": "https://gnosis-chiado.blockscout.com",
@@ -1328,9 +1388,9 @@
       "supportsShanghai": false,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=11124",
-      "etherscanBaseUrl": "https://sepolia.abscan.org",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "13370": {
       "internalId": "Cannon",
@@ -1412,9 +1472,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=17000",
-      "etherscanBaseUrl": "https://holesky.etherscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "20993": {
       "internalId": "FluentDevnet",
@@ -1496,8 +1556,8 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "APE",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=33111",
-      "etherscanBaseUrl": "https://curtis.apescan.io",
+      "etherscanApiUrl": "https://apechain-curtis.blockscout.com/api",
+      "etherscanBaseUrl": "https://apechain-curtis.blockscout.com",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
     },
     "33139": {
@@ -1508,9 +1568,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "APE",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=33139",
-      "etherscanBaseUrl": "https://apescan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://apechain.blockscout.com/api",
+      "etherscanBaseUrl": "https://apechain.blockscout.com",
+      "etherscanApiKeyName": null
     },
     "34443": {
       "internalId": "Mode",
@@ -1556,9 +1616,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=42170",
-      "etherscanBaseUrl": "https://nova.arbiscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://arbitrum-nova.blockscout.com/api",
+      "etherscanBaseUrl": "https://arbitrum-nova.blockscout.com",
+      "etherscanApiKeyName": null
     },
     "42220": {
       "internalId": "Celo",
@@ -1640,9 +1700,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=43113",
-      "etherscanBaseUrl": "https://testnet.snowscan.xyz",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://api.routescan.io/v2/network/testnet/evm/43113/etherscan/api",
+      "etherscanBaseUrl": "https://testnet.snowtrace.io",
+      "etherscanApiKeyName": null
     },
     "43114": {
       "internalId": "Avalanche",
@@ -1664,9 +1724,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "tM",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=43521",
-      "etherscanBaseUrl": "https://formicarium.memecorescan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "43522": {
       "internalId": "Insectarium",
@@ -1683,7 +1743,7 @@
     "46630": {
       "internalId": "RobinhoodTestnet",
       "name": "robinhood-testnet",
-      "averageBlocktimeHint": 400,
+      "averageBlocktimeHint": 120,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
@@ -1700,9 +1760,21 @@
       "supportsShanghai": false,
       "isTestnet": false,
       "nativeCurrencySymbol": "SOPH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=50104",
-      "etherscanBaseUrl": "https://sophscan.xyz",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
+    "54635": {
+      "internalId": "MstCoralTestnet",
+      "name": "mst-coral-testnet",
+      "averageBlocktimeHint": 3000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "tMSTC",
+      "etherscanApiUrl": "https://coral.mstscan.com/api",
+      "etherscanBaseUrl": "https://coral.mstscan.com",
+      "etherscanApiKeyName": null
     },
     "57073": {
       "internalId": "Ink",
@@ -1805,7 +1877,7 @@
       "name": "amoy",
       "averageBlocktimeHint": 2100,
       "isLegacy": false,
-      "supportsShanghai": false,
+      "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "POL",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=80002",
@@ -1844,9 +1916,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=81457",
-      "etherscanBaseUrl": "https://blastscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "84531": {
       "internalId": "BaseGoerli",
@@ -1920,6 +1992,18 @@
       "etherscanBaseUrl": "https://shadownet.explorer.etherlink.com",
       "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
     },
+    "138565": {
+      "internalId": "ValueChainTestnet",
+      "name": "valuechain-testnet",
+      "averageBlocktimeHint": 2000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "SOSO",
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
     "167000": {
       "internalId": "Taiko",
       "name": "taiko",
@@ -1940,9 +2024,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=167009",
-      "etherscanBaseUrl": "https://hekla.taikoscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "200901": {
       "internalId": "Bitlayer",
@@ -1966,6 +2050,18 @@
       "nativeCurrencySymbol": "RON",
       "etherscanApiUrl": "https://explorer-saigon-testnet-cc58e966ql.t.conduit.xyz/api/v2",
       "etherscanBaseUrl": "https://saigon-explorer.roninchain.com",
+      "etherscanApiKeyName": null
+    },
+    "286623": {
+      "internalId": "ValueChain",
+      "name": "valuechain",
+      "averageBlocktimeHint": 2000,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "SOSO",
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
       "etherscanApiKeyName": null
     },
     "314159": {
@@ -2048,9 +2144,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=534351",
-      "etherscanBaseUrl": "https://sepolia.scrollscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "534352": {
       "internalId": "Scroll",
@@ -2060,9 +2156,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "ETH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=534352",
+      "etherscanApiUrl": "https://scrollscan.com/api",
       "etherscanBaseUrl": "https://scrollscan.com",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiKeyName": null
     },
     "560048": {
       "internalId": "Hoodi",
@@ -2084,9 +2180,9 @@
       "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": "XAI",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=660279",
-      "etherscanBaseUrl": "https://xaiscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://explorer.xai-chain.net/api",
+      "etherscanBaseUrl": "https://explorer.xai-chain.net",
+      "etherscanApiKeyName": null
     },
     "688688": {
       "internalId": "PharosTestnet",
@@ -2172,6 +2268,18 @@
       "etherscanBaseUrl": null,
       "etherscanApiKeyName": null
     },
+    "1234571": {
+      "internalId": "PrimiumTestnet",
+      "name": "primium-testnet",
+      "averageBlocktimeHint": 520,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "DEX",
+      "etherscanApiUrl": "https://explorer-testnet.codexnetwork.org/api",
+      "etherscanBaseUrl": "https://explorer-testnet.codexnetwork.org",
+      "etherscanApiKeyName": null
+    },
     "5042002": {
       "internalId": "ArcTestnet",
       "name": "arc-testnet",
@@ -2189,7 +2297,7 @@
       "name": "zora",
       "averageBlocktimeHint": 2000,
       "isLegacy": false,
-      "supportsShanghai": false,
+      "supportsShanghai": true,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
       "etherscanApiUrl": "https://explorer.zora.energy/api",
@@ -2264,9 +2372,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": null,
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=168587773",
-      "etherscanBaseUrl": "https://sepolia.blastscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "324705682": {
       "internalId": "SkaleBaseSepoliaTestnet",
@@ -2324,9 +2432,9 @@
       "supportsShanghai": false,
       "isTestnet": true,
       "nativeCurrencySymbol": "SOPH",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=531050104",
-      "etherscanBaseUrl": "https://testnet.sophscan.xyz",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
     },
     "666666666": {
       "internalId": "Degen",
@@ -2396,9 +2504,9 @@
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "XAI",
-      "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=37714555429",
-      "etherscanBaseUrl": "https://sepolia.xaiscan.io",
-      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
+      "etherscanApiUrl": "https://testnet-explorer-v2.xai-chain.net/api",
+      "etherscanBaseUrl": "https://testnet-explorer-v2.xai-chain.net",
+      "etherscanApiKeyName": null
     }
   }
 }

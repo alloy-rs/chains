@@ -159,7 +159,10 @@ impl<'de> serde::Deserialize<'de> for Chain {
             }
 
             fn visit_str<E: serde::de::Error>(self, value: &str) -> Result<Self::Value, E> {
-                value.parse().map_err(serde::de::Error::custom)
+                if let Some(named) = NamedChain::from_serde_str(value) {
+                    return Ok(Chain::from_named(named));
+                }
+                value.parse::<u64>().map(Chain::from_id).map_err(E::custom)
             }
         }
 
@@ -225,7 +228,10 @@ impl Chain {
         Self(ChainKind::Named(named))
     }
 
-    /// Creates a new [`Chain`] by wrapping a [`NamedChain`].
+    /// Creates a new [`Chain`] from the given chain ID.
+    ///
+    /// If the ID belongs to a known [`NamedChain`], the result is [`ChainKind::Named`],
+    /// otherwise it is [`ChainKind::Id`].
     #[inline]
     pub fn from_id(id: u64) -> Self {
         if let Ok(named) = NamedChain::try_from(id) {
@@ -803,7 +809,8 @@ impl Chain {
         }
     }
 
-    /// Returns whether the chain implements EIP-1559 (with the type 2 EIP-2718 transaction type).
+    /// Returns whether the chain is a legacy chain, i.e. it does not implement EIP-1559
+    /// (the type 2 EIP-2718 transaction type).
     ///
     /// See [`NamedChain::is_legacy`] for more info.
     pub const fn is_legacy(self) -> bool {
@@ -951,6 +958,43 @@ mod tests {
         );
     }
 
+    #[test]
+    fn test_world_native_currency_symbol() {
+        // World Chain is an OP Stack L2 that pays gas in ETH; WLD is an ERC-20 on it.
+        assert_eq!(NamedChain::World.native_currency_symbol(), Some("ETH"));
+        assert_eq!(NamedChain::WorldSepolia.native_currency_symbol(), Some("ETH"));
+    }
+
+    #[test]
+    fn test_moderato_alias_keeps_canonical_name() {
+        let chain = "moderato".parse::<Chain>().unwrap();
+        assert_eq!(chain, Chain::tempo_moderato());
+        assert_eq!(chain.id(), 42431);
+        assert_eq!(chain.to_string(), "tempo-moderato");
+    }
+
+    #[test]
+    fn test_chiado_is_testnet() {
+        assert!(NamedChain::Chiado.is_testnet());
+        assert!(!NamedChain::Gnosis.is_testnet());
+    }
+
+    #[test]
+    fn test_hyperliquid_supports_shanghai() {
+        // HyperEVM runs the Cancun hardfork (without blobs), so PUSH0 is available.
+        assert!(Chain::from_named(NamedChain::Hyperliquid).supports_shanghai());
+        assert!(Chain::from_named(NamedChain::HyperliquidTestnet).supports_shanghai());
+    }
+
+    #[test]
+    fn test_zora_boba_and_polygon_amoy_support_shanghai() {
+        // Zora and Boba activated Canyon (Shanghai) and Ecotone (Cancun) in the
+        // superchain registry; Polygon Amoy's bor genesis sets shanghaiBlock 73100.
+        assert!(Chain::from_named(NamedChain::Zora).supports_shanghai());
+        assert!(Chain::from_named(NamedChain::Boba).supports_shanghai());
+        assert!(Chain::from_named(NamedChain::PolygonAmoy).supports_shanghai());
+    }
+
     #[cfg(feature = "rlp")]
     #[test]
     fn test_id_chain_encodable_length() {
@@ -963,15 +1007,27 @@ mod tests {
     #[cfg(feature = "serde")]
     #[test]
     fn test_serde() {
-        let chains = r#"["mainnet",1,137,80002]"#;
-        let re = r#"["mainnet","mainnet","polygon","amoy"]"#;
+        let chains = r#"["mainnet",1,"137",80002,"9876543210"]"#;
+        let re = r#"["mainnet","mainnet","polygon","amoy",9876543210]"#;
         let expected = [
             Chain::from_named(NamedChain::Mainnet),
             Chain::mainnet(),
             Chain::from_named(NamedChain::Polygon),
             Chain::from_id(80002),
+            Chain::from_id(9876543210),
         ];
         assert_eq!(serde_json::from_str::<alloc::vec::Vec<Chain>>(chains).unwrap(), expected);
         assert_eq!(serde_json::to_string(&expected).unwrap(), re);
+    }
+
+    #[cfg(feature = "serde")]
+    #[test]
+    fn chain_accepts_serde_aliases() {
+        for &(named, alias) in crate::generated::named::SERDE_ALIASES {
+            let json = format!("\"{alias}\"");
+            let chain =
+                serde_json::from_str::<Chain>(&json).unwrap_or_else(|e| panic!("{alias}: {e}"));
+            assert_eq!(chain, Chain::from_named(named), "{alias}");
+        }
     }
 }
