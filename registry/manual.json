@@ -1281,7 +1281,7 @@
       "serdeAliases": [
         "op-bnb-mainnet"
       ],
-      "averageBlocktimeHint": 1000,
+      "averageBlocktimeHint": 250,
       "supportsShanghai": true,
       "tags": [
         "optimism"
@@ -1297,7 +1297,7 @@
       "serdeAliases": [
         "op-bnb-testnet"
       ],
-      "averageBlocktimeHint": 1000,
+      "averageBlocktimeHint": 250,
       "supportsShanghai": true,
       "isTestnet": true,
       "nativeCurrencySymbol": "BNB",
