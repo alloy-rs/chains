@@ -995,6 +995,38 @@ mod tests {
         assert!(Chain::from_named(NamedChain::PolygonAmoy).supports_shanghai());
     }
 
+    #[test]
+    fn test_chains_that_execute_push0_support_shanghai() {
+        for chain in [
+            NamedChain::Cronos,
+            NamedChain::CronosTestnet,
+            NamedChain::LineaSepolia,
+            NamedChain::Flare,
+            NamedChain::FlareCoston2,
+            NamedChain::Core,
+            NamedChain::Zeta,
+            NamedChain::XdcMainnet,
+            NamedChain::XdcTestnet,
+            NamedChain::Fuse,
+            NamedChain::Plasma,
+            NamedChain::PlasmaTestnet,
+            NamedChain::Bitlayer,
+            NamedChain::Vana,
+            NamedChain::Kaia,
+            NamedChain::Story,
+            NamedChain::SeiTestnet,
+            NamedChain::SonicTestnet,
+            NamedChain::Fluent,
+            NamedChain::TelosEvm,
+            NamedChain::TelosEvmTestnet,
+            NamedChain::Metis,
+            NamedChain::Merlin,
+            NamedChain::Elastos,
+        ] {
+            assert!(chain.supports_shanghai(), "{chain}");
+        }
+    }
+
     #[cfg(feature = "rlp")]
     #[test]
     fn test_id_chain_encodable_length() {
