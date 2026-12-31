@@ -2534,6 +2534,27 @@
       "nativeCurrencySymbol": "tMSTC",
       "etherscanBaseUrl": "https://coral.mstscan.com",
       "etherscanApiUrl": "https://coral.mstscan.com/api"
+    },
+    {
+      "chainId": 2800,
+      "internalId": "Aere",
+      "name": "aere",
+      "aliases": [
+        "aere-mainnet"
+      ],
+      "averageBlocktimeHint": 610,
+      "supportsShanghai": true,
+      "nativeCurrencySymbol": "AERE",
+      "wrappedNativeToken": "0x7e84d7d66d5da4cfE46Da67CDEeB05B323e1f5e8"
+    },
+    {
+      "chainId": 28001,
+      "internalId": "AereTestnet",
+      "name": "aere-testnet",
+      "averageBlocktimeHint": 590,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "tAERE"
     }
   ]
 }
