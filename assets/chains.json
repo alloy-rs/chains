@@ -99,7 +99,7 @@
     "25": {
       "internalId": "Cronos",
       "name": "cronos",
-      "averageBlocktimeHint": 5700,
+      "averageBlocktimeHint": 500,
       "isLegacy": false,
       "supportsShanghai": false,
       "isTestnet": false,
@@ -351,7 +351,7 @@
     "137": {
       "internalId": "Polygon",
       "name": "polygon",
-      "averageBlocktimeHint": 2100,
+      "averageBlocktimeHint": 1500,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -363,7 +363,7 @@
     "143": {
       "internalId": "Monad",
       "name": "monad",
-      "averageBlocktimeHint": 400,
+      "averageBlocktimeHint": 300,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -543,7 +543,7 @@
     "338": {
       "internalId": "CronosTestnet",
       "name": "cronos-testnet",
-      "averageBlocktimeHint": 5700,
+      "averageBlocktimeHint": 500,
       "isLegacy": false,
       "supportsShanghai": false,
       "isTestnet": true,
@@ -1047,7 +1047,7 @@
     "2020": {
       "internalId": "Ronin",
       "name": "ronin",
-      "averageBlocktimeHint": 3000,
+      "averageBlocktimeHint": 2000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -1179,7 +1179,7 @@
     "4689": {
       "internalId": "Iotex",
       "name": "iotex",
-      "averageBlocktimeHint": 5000,
+      "averageBlocktimeHint": 2500,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -1299,7 +1299,7 @@
     "8453": {
       "internalId": "Base",
       "name": "base",
-      "averageBlocktimeHint": 2000,
+      "averageBlocktimeHint": 200,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -1875,7 +1875,7 @@
     "80002": {
       "internalId": "PolygonAmoy",
       "name": "amoy",
-      "averageBlocktimeHint": 2100,
+      "averageBlocktimeHint": 1000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
@@ -1935,7 +1935,7 @@
     "84532": {
       "internalId": "BaseSepolia",
       "name": "base-sepolia",
-      "averageBlocktimeHint": 2000,
+      "averageBlocktimeHint": 200,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
@@ -2007,7 +2007,7 @@
     "167000": {
       "internalId": "Taiko",
       "name": "taiko",
-      "averageBlocktimeHint": 12000,
+      "averageBlocktimeHint": 2000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -2043,7 +2043,7 @@
     "202601": {
       "internalId": "RoninTestnet",
       "name": "ronin-testnet",
-      "averageBlocktimeHint": 3000,
+      "averageBlocktimeHint": 2000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": true,
@@ -2151,7 +2151,7 @@
     "534352": {
       "internalId": "Scroll",
       "name": "scroll",
-      "averageBlocktimeHint": 3000,
+      "averageBlocktimeHint": 2000,
       "isLegacy": false,
       "supportsShanghai": true,
       "isTestnet": false,
@@ -2475,7 +2475,7 @@
     "1313161554": {
       "internalId": "Aurora",
       "name": "aurora",
-      "averageBlocktimeHint": 1100,
+      "averageBlocktimeHint": 600,
       "isLegacy": false,
       "supportsShanghai": false,
       "isTestnet": false,
@@ -2487,7 +2487,7 @@
     "1313161555": {
       "internalId": "AuroraTestnet",
       "name": "aurora-testnet",
-      "averageBlocktimeHint": 1100,
+      "averageBlocktimeHint": 600,
       "isLegacy": false,
       "supportsShanghai": false,
       "isTestnet": true,

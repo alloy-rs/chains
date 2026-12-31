@@ -941,6 +941,14 @@ mod tests {
     }
 
     #[test]
+    fn test_base_blocktime_hint() {
+        // Base produces 200 ms blocks since the Denim upgrade.
+        for chain in [NamedChain::Base, NamedChain::BaseSepolia] {
+            assert_eq!(chain.average_blocktime_hint(), Some(Duration::from_millis(200)));
+        }
+    }
+
+    #[test]
     fn test_tempo_devnet_metadata() {
         let named = NamedChain::TempoDevnet;
         let chain = Chain::from_named(named);
