@@ -930,6 +930,15 @@ mod tests {
     }
 
     #[test]
+    fn test_mantle_wrapped_native_token_is_wmnt() {
+        // MNT is the native currency; 0xdEAd..1111 is the predeploy for bridged ETH.
+        assert_eq!(
+            NamedChain::Mantle.wrapped_native_token(),
+            Some(alloy_primitives::address!("0x78c1b0C915c4FAA5FffA6CAbf0219DA63d7f4cb8"))
+        );
+    }
+
+    #[test]
     fn test_is_bsc() {
         assert!(NamedChain::BinanceSmartChain.is_bsc());
         assert!(NamedChain::BinanceSmartChainTestnet.is_bsc());
