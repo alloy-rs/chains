@@ -1092,6 +1092,18 @@
       "etherscanBaseUrl": "https://abscan.org",
       "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
+    "2800": {
+      "internalId": "Aere",
+      "name": "aere",
+      "averageBlocktimeHint": 610,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": false,
+      "nativeCurrencySymbol": "AERE",
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
     "4002": {
       "internalId": "FantomTestnet",
       "name": "fantom-testnet",
@@ -1520,6 +1532,18 @@
       "supportsShanghai": false,
       "isTestnet": false,
       "nativeCurrencySymbol": null,
+      "etherscanApiUrl": null,
+      "etherscanBaseUrl": null,
+      "etherscanApiKeyName": null
+    },
+    "28001": {
+      "internalId": "AereTestnet",
+      "name": "aere-testnet",
+      "averageBlocktimeHint": 590,
+      "isLegacy": false,
+      "supportsShanghai": true,
+      "isTestnet": true,
+      "nativeCurrencySymbol": "tAERE",
       "etherscanApiUrl": null,
       "etherscanBaseUrl": null,
       "etherscanApiKeyName": null
