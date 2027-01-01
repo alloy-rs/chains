@@ -966,6 +966,16 @@ mod tests {
     }
 
     #[test]
+    fn test_etherscan_v2_chains_use_etherscan_api_key() {
+        // These chains are verified through the Etherscan v2 API, which needs an Etherscan key.
+        for chain in [NamedChain::World, NamedChain::WorldSepolia, NamedChain::CeloSepolia] {
+            let (api, _) = chain.etherscan_urls().unwrap();
+            assert!(api.starts_with("https://api.etherscan.io/v2/api"), "{chain:?}: {api}");
+            assert_eq!(chain.etherscan_api_key_name(), Some("ETHERSCAN_API_KEY"), "{chain:?}");
+        }
+    }
+
+    #[test]
     fn test_moderato_alias_keeps_canonical_name() {
         let chain = "moderato".parse::<Chain>().unwrap();
         assert_eq!(chain, Chain::tempo_moderato());
