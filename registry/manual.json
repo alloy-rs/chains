@@ -804,7 +804,7 @@
       "isTestnet": true,
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=11142220",
       "etherscanBaseUrl": "https://sepolia.celoscan.io",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY",
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY",
       "nativeCurrencySymbol": "CELO"
     },
     {
@@ -1553,7 +1553,7 @@
       "supportsShanghai": true,
       "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=480",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY",
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY",
       "tags": [
         "optimism"
       ],
@@ -1571,7 +1571,7 @@
       "isTestnet": true,
       "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4801",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY",
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY",
       "tags": [
         "optimism"
       ],
