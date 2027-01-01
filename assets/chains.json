@@ -610,7 +610,7 @@
       "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=480",
       "etherscanBaseUrl": "https://worldscan.org",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "595": {
       "internalId": "AcalaMandalaTestnet",
@@ -1198,7 +1198,7 @@
       "nativeCurrencySymbol": "ETH",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=4801",
       "etherscanBaseUrl": "https://sepolia.worldscan.org",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "5000": {
       "internalId": "Mantle",
@@ -2314,7 +2314,7 @@
       "nativeCurrencySymbol": "CELO",
       "etherscanApiUrl": "https://api.etherscan.io/v2/api?chainid=11142220",
       "etherscanBaseUrl": "https://sepolia.celoscan.io",
-      "etherscanApiKeyName": "BLOCKSCOUT_API_KEY"
+      "etherscanApiKeyName": "ETHERSCAN_API_KEY"
     },
     "11155111": {
       "internalId": "Sepolia",
